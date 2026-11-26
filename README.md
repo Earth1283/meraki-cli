@@ -2,6 +2,8 @@
 
 Fast, terminal-native Rust client for **Meraki Education** with full read/write support, configurable auth storage, an interactive Ratatui TUI (mouse tracking, command palette, hotkeys, inline `:` REPL), a standalone REPL, and a full scriptable CLI.
 
+Landing page: [earth1283.github.io/meraki-cli](https://earth1283.github.io/meraki-cli/)
+
 ## Installation
 
 ### Prebuilt Nightly™ binaries

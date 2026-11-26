@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meraki CLI — Zero Chromium. All Meraki.</title>
+  <meta name="description" content="Introducing Meraki CLI. Rendered at 2x HiDPI resolution with scroll-scrubbed keynote choreography, kinetic typography, mouse-tracked Ratatui TUI, and configurable auth storage.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="globalnav" id="top">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top" aria-label="Meraki CLI Home">
+        <span class="nav-glyph" aria-hidden="true">&gt;_</span>
+        <span>Meraki CLI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#silicon">R1 Rust</a>
+        <a href="#tui-cinema">Cinema</a>
+        <a href="#tui">Interactive TUI</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#compare">Compare</a>
+        <a href="#download">Nightly™</a>
+      </nav>
+      <a class="nav-cta" href="#download">Download</a>
+    </div>
+    <div class="nav-progress-track" aria-hidden="true">
+      <div class="nav-progress-fill" id="page-progress-fill"></div>
+    </div>
+  </header>
+
+  <div class="promo-ribbon">
+    <div class="container">
+      <p>
+        Get Meraki CLI Nightly™ for $0/mo. for 0 mo. with zero Chromium processes.<sup class="fn-ref"><a href="#fn-1">1</a></sup>
+        <a href="#download" class="promo-link">Download now ›</a>
+      </p>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="overview">
+      <canvas class="hero-ambient-canvas" data-scene="hero" aria-hidden="true"></canvas>
+      <div class="container hero-inner" id="hero-stage">
+        <span class="eyebrow-badge hero-anim hero-anim-1">NEW · RUST NATIVE · NIGHTLY™</span>
+        <h1 class="display-xl hero-anim hero-anim-2">Zero Chromium.<br>All Meraki.</h1>
+        <p class="hero-sub hero-anim hero-anim-3">
+          The fastest, lightest, most aggressively over-engineered Meraki client we’ve ever shipped.
+          Type <code class="inline-code">:q</code> when you’re done.<sup class="fn-ref"><a href="#fn-2">2</a></sup>
+        </p>
+        <div class="hero-actions hero-anim hero-anim-4">
+          <a class="btn btn-primary" href="#download">Download Nightly™</a>
+          <a class="btn btn-ghost" href="#silicon">Meet R1 Silicon ›</a>
+        </div>
+        <p class="hero-price hero-anim hero-anim-4">From $0 or 0¢/mo. for 24 mo. · AGPL-3.0 · macOS, Linux &amp; Windows</p>
+      </div>
+    </section>
+
+    <!-- STICKY SCROLL-SCRUBBED CHAPTER 1: R1 SILICON (FULL-BLEED 2x CANVAS BACKGROUND) -->
+    <section class="scroll-chapter chapter-black" id="silicon" data-chapter="silicon">
+      <div class="sticky-stage">
+        <div class="stage-bg" aria-hidden="true">
+          <canvas class="motion-canvas" data-scene="silicon"></canvas>
+          <video
+            class="scrub-video"
+            muted
+            playsinline
+            preload="auto"
+            poster="media/silicon-r1-poster.png"
+            hidden
+          >
+            <source src="media/silicon-r1.webm" type="video/webm">
+            <source src="media/silicon-r1.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="stage-scrim stage-scrim-black" aria-hidden="true"></div>
+        <div class="beat-stage">
+          <div class="beat-copy is-active" data-beat-start="0.00" data-beat-end="0.22">
+            <span class="beat-kicker">R1 RUST ARCHITECTURE</span>
+            <h2>Zero Chromium. Forged in Rust.</h2>
+            <p>Compiled directly to native machine code. No GPU helper, no renderer sandbox, no 1.4 GB browser tax.</p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.22" data-beat-end="0.44">
+            <span class="beat-kicker">R1 SILICON</span>
+            <h2>A leap of historic proportions.<br>Literally just one binary.</h2>
+            <p>Machined from pure native instructions with zero Electron bloat along for the ride.</p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.44" data-beat-end="0.68">
+            <span class="beat-kicker">FOUR SUBSYSTEMS</span>
+            <h2>Tokio. Ratatui. Argon2id. Seroval.</h2>
+            <p>Single-flight refresh locks, 60fps mouse-tracked TUI, and HAR-verified PostgREST fallbacks.<sup class="fn-ref"><a href="#fn-3">3</a></sup></p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.68" data-beat-end="0.87">
+            <span class="beat-kicker">MEMORY BENCHMARK</span>
+            <h2>Up to 100× less memory.</h2>
+            <p>14 MB resident vs 1,420 MB of idle browser tabs. Your laptop fan can finally retire.</p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.87" data-beat-end="1.01">
+            <span class="beat-kicker">NATIVE PERFECTION</span>
+            <h2>One binary. Zero excuses.</h2>
+            <p>Built to disappear into your workflow at full native speed.</p>
+          </div>
+        </div>
+        <button type="button" class="ambient-play-btn" data-toggle-play="silicon" aria-label="Toggle ambient motion playback" title="Play / Pause motion">
+          <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><polygon points="4,2 14,8 4,14" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- STAT PILLARS -->
+    <section class="section-dark stats-band">
+      <div class="container">
+        <div class="stat-pillars">
+          <div class="stat-pillar reveal">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Chromium processes</div>
+            <p class="stat-desc">No GPU helper, no renderer sandbox, no laptop fan pretending it’s an Airbus A320 during homeroom.</p>
+          </div>
+          <div class="stat-pillar reveal">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Read &amp; write parity</div>
+            <p class="stat-desc">Turn in files up to 25 MiB, sync drafts, verify 2FA, take quizzes, message teachers, and run What-If grades.</p>
+          </div>
+          <div class="stat-pillar reveal">
+            <div class="stat-num">17</div>
+            <div class="stat-label">CLI subcommands</div>
+            <p class="stat-desc">Script everything with <code class="inline-code-dark">--json</code>, drop into <code class="inline-code-dark">meraki repl</code>, or live inside the Ratatui TUI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STICKY SCROLL-SCRUBBED CHAPTER 2: TUI CINEMA (FULL-BLEED 2x CANVAS BACKGROUND) -->
+    <section class="scroll-chapter chapter-charcoal" id="tui-cinema" data-chapter="tui">
+      <div class="sticky-stage">
+        <div class="stage-bg" aria-hidden="true">
+          <canvas class="motion-canvas" data-scene="tui"></canvas>
+          <video
+            class="scrub-video"
+            muted
+            playsinline
+            preload="auto"
+            poster="media/tui-keynote-poster.png"
+            hidden
+          >
+            <source src="media/tui-keynote.webm" type="video/webm">
+            <source src="media/tui-keynote.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="stage-scrim stage-scrim-charcoal" aria-hidden="true"></div>
+        <div class="beat-stage">
+          <div class="beat-copy is-active" data-beat-start="0.00" data-beat-end="0.30">
+            <span class="beat-kicker">INSTANT BOOT</span>
+            <h2>Opens before Enter comes back up.</h2>
+            <p>Hydrates from your local snapshot immediately while Supabase syncs in the background.</p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.30" data-beat-end="0.54">
+            <span class="beat-kicker">SPOTLIGHT FOR YOUR TERMINAL</span>
+            <h2><code class="inline-code-dark">Ctrl+P</code>. Teleport anywhere.</h2>
+            <p>Subsequence acronym fuzzy scoring (<code class="inline-code-dark">gtc</code> → Go to Classes) with recency memory.</p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.54" data-beat-end="0.76">
+            <span class="beat-kicker">LIVE WHAT-IF</span>
+            <h2>Simulate grades at 60 frames per second.</h2>
+            <p>Test score overrides across weighted categories before you decide whether to do Problem Set 4.</p>
+          </div>
+          <div class="beat-copy" data-beat-start="0.76" data-beat-end="1.01">
+            <span class="beat-kicker">VIM MUSCLE MEMORY</span>
+            <h2><code class="inline-code-dark">Esc</code> → <code class="inline-code-dark">:q</code>. Iris-out teardown.</h2>
+            <p>Clean RAII terminal teardown restores raw mode and mouse capture every single time.</p>
+          </div>
+        </div>
+        <button type="button" class="ambient-play-btn" data-toggle-play="tui" aria-label="Toggle ambient motion playback" title="Play / Pause motion">
+          <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><polygon points="4,2 14,8 4,14" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY INTERLUDE -->
+    <section class="kinetic-interlude" id="kinetic-interlude" aria-hidden="true">
+      <div class="kinetic-row kinetic-row-left">
+        <span>ZERO CHROMIUM · <em class="kinetic-accent">RUST NATIVE</em> · <em class="kinetic-outline">ZERO CHROMIUM</em> · RUST NATIVE · </span>
+        <span>ZERO CHROMIUM · <em class="kinetic-accent">RUST NATIVE</em> · <em class="kinetic-outline">ZERO CHROMIUM</em> · RUST NATIVE · </span>
+      </div>
+      <div class="kinetic-row kinetic-row-right">
+        <span>MOUSE TRACKED · <em class="kinetic-outline">VIM HOTKEYS</em> · <em class="kinetic-accent">2× HIDPI</em> · RATATUI TUI · </span>
+        <span>MOUSE TRACKED · <em class="kinetic-outline">VIM HOTKEYS</em> · <em class="kinetic-accent">2× HIDPI</em> · RATATUI TUI · </span>
+      </div>
+      <div class="kinetic-row kinetic-row-left">
+        <span><em class="kinetic-accent">CTRL+P</em> PALETTE · <em class="kinetic-outline">ESC :Q</em> · SEROVAL RPC · NIGHTLY™ · </span>
+        <span><em class="kinetic-accent">CTRL+P</em> PALETTE · <em class="kinetic-outline">ESC :Q</em> · SEROVAL RPC · NIGHTLY™ · </span>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TUI PLAYGROUND + BENTO -->
+    <section class="section-light" id="tui">
+      <div class="container">
+        <div class="section-head-light reveal">
+          <p class="eyebrow-light">INTERACTIVE DEMO · TUI · CLI · REPL</p>
+          <h2 class="display-lg-light">Don’t just watch it. Drive it.</h2>
+          <p class="lead-light">Click tabs, flip themes, open <code class="inline-code">Ctrl+P</code>, or type <code class="inline-code">:q</code> below.</p>
+        </div>
+
+        <div class="tui-showcase reveal" id="tui-simulator" data-theme="default">
+          <div class="tui-chrome">
+            <div class="chrome-dots" aria-hidden="true">
+              <span class="dot dot-close"></span>
+              <span class="dot dot-min"></span>
+              <span class="dot dot-max"></span>
+            </div>
+            <div class="chrome-title">meraki — 120×34 — zsh</div>
+            <div class="chrome-controls">
+              <button type="button" class="chip-btn is-active" data-tui-theme="default">default</button>
+              <button type="button" class="chip-btn" data-tui-theme="paper">paper</button>
+              <button type="button" class="chip-btn" data-tui-theme="mono">mono</button>
+              <button type="button" class="chip-btn chip-accent" id="open-palette-btn">Ctrl+P</button>
+            </div>
+          </div>
+
+          <div class="tui-screen" id="tui-screen">
+            <div class="tui-topbar">
+              <span class="tui-pill-brand">meraki</span>
+              <span class="tui-top-name">Joshua W.</span>
+              <span class="tui-top-sep">·</span>
+              <span class="tui-top-good">93.4% A</span>
+              <span class="tui-top-dim">(3.88 GPA)</span>
+              <span class="tui-top-sep">·</span>
+              <span class="tui-top-warn">2 unread</span>
+              <span class="tui-top-muted">[keyring]</span>
+            </div>
+
+            <div class="tui-columns">
+              <aside class="tui-pane tui-sidebar" aria-label="TUI sections">
+                <div class="tui-pane-title">Sections</div>
+                <ul class="tui-tab-list" id="tui-tab-list">
+                  <li><button type="button" class="tui-tab is-active" data-tab="overview"><span>▎</span> <span class="tui-key">1</span> Overview</button></li>
+                  <li><button type="button" class="tui-tab" data-tab="classes"><span> </span> <span class="tui-key">2</span> Classes <span class="tui-cnt">4</span></button></li>
+                  <li><button type="button" class="tui-tab" data-tab="assignments"><span> </span> <span class="tui-key">3</span> Assignments <span class="tui-cnt">6</span></button></li>
+                  <li><button type="button" class="tui-tab" data-tab="grades"><span> </span> <span class="tui-key">4</span> Grades <span class="tui-cnt">12</span></button></li>
+                  <li><button type="button" class="tui-tab" data-tab="messages"><span> </span> <span class="tui-key">7</span> Messages <span class="tui-cnt">2</span></button></li>
+                </ul>
+              </aside>
+
+              <section class="tui-pane tui-list-pane" aria-label="TUI items">
+                <div class="tui-pane-title" id="tui-list-title">Overview (4)</div>
+                <ul class="tui-rows" id="tui-rows"></ul>
+              </section>
+
+              <section class="tui-pane tui-detail-pane" aria-label="TUI details">
+                <div class="tui-pane-title">Detail</div>
+                <div class="tui-detail-body" id="tui-detail-body"></div>
+              </section>
+            </div>
+
+            <div class="tui-repl-drawer" id="tui-repl-drawer" hidden>
+              <div class="tui-pane-title">REPL Output (Esc to close)</div>
+              <pre class="tui-repl-log" id="tui-repl-log"></pre>
+            </div>
+
+            <form class="tui-footer" id="tui-repl-form" autocomplete="off">
+              <label for="tui-repl-input" class="tui-repl-prompt">:</label>
+              <input
+                id="tui-repl-input"
+                type="text"
+                placeholder="try :gpa, :theme paper, :checkin 5 surviving, :help, or :q"
+                aria-label="TUI REPL command input"
+              >
+              <span class="tui-toast" id="tui-toast" hidden></span>
+            </form>
+
+            <div class="tui-palette-overlay" id="tui-palette-overlay" hidden>
+              <div class="tui-palette-box">
+                <div class="tui-pane-title">Command Palette (Ctrl+P)</div>
+                <input
+                  id="tui-palette-input"
+                  type="text"
+                  placeholder="Type a command, class, assignment, or tab…"
+                  aria-label="Command palette search"
+                >
+                <ul class="tui-palette-list" id="tui-palette-list"></ul>
+              </div>
+            </div>
+
+            <div class="tui-quit-overlay" id="tui-quit-overlay" hidden>
+              <div class="tui-quit-card">
+                <span class="eyebrow-badge">SESSION EXITED</span>
+                <h3>You actually typed <code>:q</code>. Respect.</h3>
+                <p>Vim muscle memory acknowledged. Your terminal exited cleanly with zero memory leaks and zero background Electron helpers.</p>
+                <button type="button" class="btn btn-primary" id="reopen-tui-btn">Relaunch TUI</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-grid bento-after-demo">
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-tag">RATATUI INTERFACE</div>
+            <h3>Mouse tracking. Vim hotkeys. Adaptive 3-pane layout.</h3>
+            <p>
+              Navigate with <code class="inline-code">j/k</code>, jump tabs with <code class="inline-code">1–9</code>,
+              click sidebar rows or scroll hovered panes with your mouse wheel, and press <code class="inline-code">Ctrl+E</code> inside Turn-in or Compose to hand off straight to <code class="inline-code">$EDITOR</code>.
+            </p>
+            <div class="hotkey-strip">
+              <span><code>Ctrl+P</code> Palette</span>
+              <span><code>:</code> REPL bar</span>
+              <span><code>/</code> Filter</span>
+              <span><code>s</code> Submit</span>
+              <span><code>w</code> What-If</span>
+              <span><code>n</code> Context New</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-dark reveal">
+            <div class="bento-tag-dark">FUZZY SEARCH</div>
+            <h3>Command Palette.<br>Think Spotlight, minus the indexing.</h3>
+            <p>
+              Subsequence scoring rewards acronyms (<code class="inline-code-dark">gtc</code> → <em>Go to Classes</em>), word boundaries, and recency across every class, assignment, thread, quiz, and file.
+            </p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-tag">HAR-VERIFIED API</div>
+            <h3>Built straight from wire captures.<sup class="fn-ref"><a href="#fn-3">3</a></sup></h3>
+            <p>
+              Speaks TanStack Start’s <code class="inline-code">seroval</code> RPC trees, single-flight token refresh locks, PostgREST <code class="inline-code">57014</code> fallback ladders, and server-function check-ins when REST 403s.
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide-2 reveal">
+            <div class="bento-tag">FULL WRITE ACCESS</div>
+            <h3>Not a toy dashboard. Writes are a first-class feature.</h3>
+            <div class="rw-grid">
+              <div><strong>Assignments</strong><span>Upload attachments, save local/cloud drafts, submit final work</span></div>
+              <div><strong>Messages</strong><span>Compose, trigger push/email notify, mark threads read</span></div>
+              <div><strong>Quizzes</strong><span>Fetch live questions via seroval &amp; submit scored answers</span></div>
+              <div><strong>2FA &amp; Account</strong><span>Password + TOTP challenge, enroll, rotate backup codes, <code class="inline-code">--invisible</code></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY & AUTH STORE -->
+    <section class="section-subtle" id="privacy">
+      <div class="container">
+        <div class="section-head-light reveal">
+          <p class="eyebrow-light">SECURITY ARCHITECTURE</p>
+          <h2 class="display-lg-light">Privacy. That’s meraki-cli.</h2>
+          <p class="lead-light">
+            Zero telemetry. Zero middleman servers. Your tokens talk straight to Supabase and live wherever you tell them to.
+          </p>
+        </div>
+
+        <div class="auth-grid">
+          <div class="auth-card reveal">
+            <div class="auth-badge">DEFAULT</div>
+            <h3>OS Keyring</h3>
+            <p>Uses macOS Keychain, Windows Credential Manager, or Linux keyutils &amp; Secret Service. Runs off the Tokio runtime so <code class="inline-code">zbus</code> never loses its mind.</p>
+            <code>auth.backend = "keyring"</code>
+          </div>
+          <div class="auth-card reveal">
+            <div class="auth-badge-muted">HEADLESS</div>
+            <h3>Encrypted File</h3>
+            <p>Derives a 256-bit key with Argon2id and seals <code class="inline-code">session.enc</code> with ChaCha20-Poly1305 under strict <code class="inline-code">0600</code> permissions.</p>
+            <code>auth.backend = "encrypted-file"</code>
+          </div>
+          <div class="auth-card reveal">
+            <div class="auth-badge-muted">MINIMAL</div>
+            <h3>Plain File</h3>
+            <p>Stores <code class="inline-code">session.json</code> with atomic writes and <code class="inline-code">0600</code> owner-only permissions for scripts and containers.</p>
+            <code>auth.backend = "plain-file"</code>
+          </div>
+          <div class="auth-card reveal">
+            <div class="auth-badge-muted">EPHEMERAL</div>
+            <h3>Environment</h3>
+            <p>Reads <code class="inline-code">MERAKI_ACCESS_TOKEN</code> and <code class="inline-code">MERAKI_REFRESH_TOKEN</code> straight from your shell without touching disk.</p>
+            <code>--auth-store env</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON MATRIX -->
+    <section class="section-white" id="compare">
+      <div class="container">
+        <div class="section-head-light reveal">
+          <h2 class="display-lg-light">Which Meraki is right for you?</h2>
+        </div>
+
+        <div class="compare-table-wrap reveal">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col">Official Meraki</th>
+                <th scope="col">meraki-web</th>
+                <th scope="col" class="col-pro">meraki-cli Pro<span class="th-new">Nightly™</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Browser required</th>
+                <td>Yes (Chromium)</td>
+                <td>Yes (still Chromium)</td>
+                <td class="col-pro"><strong>No. Just a terminal.</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Command Palette (<code class="inline-code">Ctrl+P</code>)</th>
+                <td>No</td>
+                <td>Yes</td>
+                <td class="col-pro"><strong>Yes + recency memory</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Scriptable <code class="inline-code">--json</code> &amp; REPL</th>
+                <td>No</td>
+                <td>No</td>
+                <td class="col-pro"><strong>17 subcommands + REPL</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Turn-ins, drafts &amp; <code class="inline-code">$EDITOR</code></th>
+                <td>Web textarea</td>
+                <td>Textarea + IndexedDB</td>
+                <td class="col-pro"><strong>Cloud/local + <code class="inline-code">$EDITOR</code></strong></td>
+              </tr>
+              <tr>
+                <th scope="row">TUI themes</th>
+                <td>Light</td>
+                <td>Light / Dark / Notebook</td>
+                <td class="col-pro"><strong>default / paper / mono</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Auth storage</th>
+                <td>localStorage</td>
+                <td>localStorage</td>
+                <td class="col-pro"><strong>Keyring / Argon2id / 0600 / Env</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Respects <code class="inline-code">:q</code></th>
+                <td>No</td>
+                <td>No</td>
+                <td class="col-pro"><strong>Naturally.<sup class="fn-ref"><a href="#fn-2">2</a></sup></strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- NIGHTLY DOWNLOADS -->
+    <section class="section-dark" id="download">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-badge">GITHUB NIGHTLY™ RELEASE</span>
+          <h2 class="display-lg">Built on every push.<br>Ready for every platform.</h2>
+          <p class="lead-dark">
+            Freshly cross-compiled by GitHub Actions after <code class="inline-code-dark">cargo test</code> and
+            <code class="inline-code-dark">cargo clippy -- -D warnings</code> pass.<sup class="fn-ref"><a href="#fn-4">4</a></sup>
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <a class="dl-card reveal" href="https://github.com/Earth1283/meraki-cli/releases/download/nightly/meraki-macos-arm64.tar.gz">
+            <div class="dl-os">macOS · Apple Silicon</div>
+            <div class="dl-arch">aarch64-apple-darwin</div>
+            <div class="dl-file">meraki-macos-arm64.tar.gz</div>
+            <span class="dl-link">Download ›</span>
+          </a>
+          <a class="dl-card reveal" href="https://github.com/Earth1283/meraki-cli/releases/download/nightly/meraki-macos-x86_64.tar.gz">
+            <div class="dl-os">macOS · Intel</div>
+            <div class="dl-arch">x86_64-apple-darwin</div>
+            <div class="dl-file">meraki-macos-x86_64.tar.gz</div>
+            <span class="dl-link">Download ›</span>
+          </a>
+          <a class="dl-card reveal" href="https://github.com/Earth1283/meraki-cli/releases/download/nightly/meraki-linux-x86_64.tar.gz">
+            <div class="dl-os">Linux · amd64</div>
+            <div class="dl-arch">x86_64-unknown-linux-gnu</div>
+            <div class="dl-file">meraki-linux-x86_64.tar.gz</div>
+            <span class="dl-link">Download ›</span>
+          </a>
+          <a class="dl-card reveal" href="https://github.com/Earth1283/meraki-cli/releases/download/nightly/meraki-windows-x86_64.zip">
+            <div class="dl-os">Windows · amd64</div>
+            <div class="dl-arch">x86_64-pc-windows-msvc</div>
+            <div class="dl-file">meraki-windows-x86_64.zip</div>
+            <span class="dl-link">Download ›</span>
+          </a>
+        </div>
+
+        <div class="install-box reveal">
+          <div class="install-header">
+            <div class="install-tabs" role="tablist" aria-label="Install method">
+              <button type="button" class="install-tab is-active" data-install="linux">Linux curl</button>
+              <button type="button" class="install-tab" data-install="macos">macOS Silicon curl</button>
+              <button type="button" class="install-tab" data-install="cargo">Cargo</button>
+              <button type="button" class="install-tab" data-install="headless">Headless Linux setup</button>
+            </div>
+            <button type="button" class="copy-btn" id="copy-install-btn">Copy</button>
+          </div>
+          <pre class="install-code" id="install-code">curl -fsSL https://github.com/Earth1283/meraki-cli/releases/download/nightly/meraki-linux-x86_64.tar.gz | tar -xz &amp;&amp; ./meraki --help</pre>
+          <div class="install-meta">
+            <a href="https://github.com/Earth1283/meraki-cli/releases/download/nightly/SHA256SUMS.txt">SHA256SUMS.txt ›</a>
+            <a href="https://github.com/Earth1283/meraki-cli/releases/tag/nightly">View Nightly™ release on GitHub ›</a>
+            <a href="https://github.com/Earth1283/meraki-cli">Source repository ›</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ol class="footnotes">
+        <li id="fn-1">Zero dollars per month, zero Chromium helper processes, and zero regrets. Memory savings depend on how many tabs you were previously torturing your laptop with.</li>
+        <li id="fn-2">Yes, <code class="inline-code">Esc</code> followed by <code class="inline-code">:q</code> and Enter actually exits the TUI. Tested by someone who typed it purely out of reflex.</li>
+        <li id="fn-3">API endpoints, seroval server functions, and fallback queries were observed directly from captured HAR traffic and <code class="inline-code">meraki-web</code>.</li>
+        <li id="fn-4">Nightly™ is not a trademarked hardware event; it is a rolling prerelease tag overwritten automatically on every push to <code class="inline-code">main</code>.</li>
+        <li id="fn-5">Independent AGPL-3.0 client. Not affiliated with, endorsed by, or blessed by Apple Inc. or Meraki Education. Please don’t sue a student CLI.</li>
+      </ol>
+
+      <div class="footer-bar">
+        <p>Copyright © 2026 Earth1283 · Licensed under AGPL-3.0-or-later.</p>
+        <div class="footer-links">
+          <a href="https://github.com/Earth1283/meraki-cli">GitHub</a>
+          <a href="https://github.com/Earth1283/meraki-cli/releases/tag/nightly">Nightly™</a>
+          <a href="https://github.com/Earth1283/meraki-cli/blob/main/LICENSE">License</a>
+          <a href="https://earth1283.github.io/meraki-web/">meraki-web</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
