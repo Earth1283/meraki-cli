@@ -1,0 +1,39 @@
+[package]
+name = "meraki-cli"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Native Rust CLI, REPL, and Ratatui TUI client for Meraki Education"
+
+[[bin]]
+name = "meraki"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "fs", "io-std", "signal"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+clap = { version = "4", features = ["derive", "env"] }
+ratatui = "0.29"
+crossterm = "0.28"
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+thiserror = "2"
+anyhow = "1"
+keyring = { version = "3", features = ["apple-native", "windows-native", "linux-native-async-persistent", "tokio", "crypto-rust"] }
+chacha20poly1305 = "0.10"
+argon2 = "0.5"
+rand = "0.8"
+base64 = "0.22"
+zeroize = { version = "1", features = ["derive"] }
+rpassword = "7"
+shell-words = "1"
+urlencoding = "2"
+mime_guess = "2"
+unicode-width = "0.2"
+comfy-table = "7"
+
+[dev-dependencies]
+tempfile = "3"
